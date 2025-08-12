@@ -1,0 +1,118 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokédex</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <div class="pokedex-container">
+        <div class="pokedex-left">
+            <div class="pokedex-title">POKÉDEX</div>
+            <div class="top-section">
+                <div class="controls-top">
+                    <div class="led-indicators">
+                        <div class="led red"></div>
+                        <div class="led green"></div>
+                        <div class="led yellow"></div>
+                    </div>
+                    <div class="main-button">
+                        <div class="main-button-inner"></div>
+                    </div>
+                </div>
+                <div class="display-container">
+                    <div class="screen">
+                        <div class="default-screen">Enter Pokémon name to begin</div>
+                        <img id="pokemonImg" src="" alt="Pokemon Image">
+                    </div>
+                </div>
+            </div>
+            <div class="bottom-section">
+
+
+
+
+
+
+            </div>
+            <div class="pokemon-info">
+                <div id="pokemonName">-</div>
+                <div id="pokemonType">-</div>
+            </div>
+        </div>
+
+
+        <div class="hinge"></div>
+
+
+        <div class="pokedex-right">
+            <div class="pokedex-title">CONTROLS</div>
+            <div class="search-container">
+                <input type="text" id="searchName" placeholder="Enter Pokémon Name">
+                <button id="searchBtn">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+            <div id="error" class="error">Pokémon not found!</div>
+
+
+            <div class="grid-section">
+                <div class="grid-square"></div>
+                <div class="grid-square"></div>
+                <div class="grid-square"></div>
+                <div class="grid-square"></div>
+                <div class="grid-square"></div>
+                <div class="grid-square"></div>
+                <div class="grid-square"></div>
+                <div class="grid-square"></div>
+            </div>
+
+
+            <div class="button-section">
+                <div class="small-buttons">
+                    <div class="small-btn"></div>
+                    <div class="small-btn"></div>
+                </div>
+                <div class="large-btn"></div>
+            </div>
+
+
+
+
+            <div id="stats" class="stats-container">
+                <div class="stat-row">
+                    <span class="stat-name">HP:</span>
+                    <span class="stat-value" id="hp">-</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-name">Attack:</span>
+                    <span class="stat-value" id="attack">-</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-name">Defense:</span>
+                    <span class="stat-value" id="defense">-</span>
+                </div>
+                <div class="stat-row">
+                    <span class="stat-name">Speed:</span>
+                    <span class="stat-value" id="speed">-</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+ <script src="app.js"></script>
+</body>
+
+
+</html>
+
